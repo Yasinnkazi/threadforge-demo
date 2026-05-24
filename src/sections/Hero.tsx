@@ -58,7 +58,7 @@ export default function Hero() {
         </motion.div>
       ))}
 
-      <div className="relative z-10 max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 w-full">
+      <div className="relative z-10 max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 w-full pb-32 lg:pb-36">
         <div className="max-w-4xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
