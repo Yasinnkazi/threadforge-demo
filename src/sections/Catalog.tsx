@@ -5,15 +5,15 @@ import AnimatedText from '@/components/ui/AnimatedText'
 import GlassCard from '@/components/ui/GlassCard'
 
 const products = [
-  { icon: Shirt, title: 'Custom T-Shirts', desc: 'Premium ringspun cotton, crew & v-necks, full-color printing.', from: '$8.50/unit', badge: 'Best Seller' },
-  { icon: Layers, title: 'Hoodies & Sweatshirts', desc: 'Heavyweight fleece, zip-ups, pullovers with front or back prints.', from: '$18.00/unit', badge: 'Trending' },
-  { icon: ShirtIcon, title: 'Polo Shirts', desc: 'Pique, jersey, and performance mesh with embroidery options.', from: '$14.00/unit', badge: '' },
-  { icon: Medal, title: 'Sports Jerseys', desc: 'Full sublimation, screen-printed, team sets with numbering.', from: '$22.00/unit', badge: 'Popular' },
-  { icon: HardHat, title: 'Workwear', desc: 'Hi-vis vests, safety shirts, industrial-grade uniforms.', from: '$16.50/unit', badge: '' },
-  { icon: BaggageClaim, title: 'Bags & Accessories', desc: 'Tote bags, drawstrings, caps, and custom labels.', from: '$4.50/unit', badge: 'New' },
-  { icon: Baby, title: 'Kids Apparel', desc: 'Youth sizing, soft fabrics, fun prints for schools & events.', from: '$7.00/unit', badge: '' },
-  { icon: Wind, title: 'Outerwear', desc: 'Windbreakers, bomber jackets, varsity jackets with embroidery.', from: '$32.00/unit', badge: 'Premium' },
-  { icon: Sparkles, title: 'Custom Patches', desc: 'Chenille, embroidered, PVC, and woven patches for any use.', from: '$2.00/unit', badge: '' },
+  { icon: Shirt, title: 'Custom T-Shirts', desc: 'Premium ringspun cotton, crew & v-necks, full-color printing.', from: '₹699/unit', badge: 'Best Seller' },
+  { icon: Layers, title: 'Hoodies & Sweatshirts', desc: 'Heavyweight fleece, zip-ups, pullovers with front or back prints.', from: '₹1,499/unit', badge: 'Trending' },
+  { icon: ShirtIcon, title: 'Polo Shirts', desc: 'Pique, jersey, and performance mesh with embroidery options.', from: '₹1,199/unit', badge: '' },
+  { icon: Medal, title: 'Sports Jerseys', desc: 'Full sublimation, screen-printed, team sets with numbering.', from: '₹1,799/unit', badge: 'Popular' },
+  { icon: HardHat, title: 'Workwear', desc: 'Hi-vis vests, safety shirts, industrial-grade uniforms.', from: '₹1,399/unit', badge: '' },
+  { icon: BaggageClaim, title: 'Bags & Accessories', desc: 'Tote bags, drawstrings, caps, and custom labels.', from: '₹399/unit', badge: 'New' },
+  { icon: Baby, title: 'Kids Apparel', desc: 'Youth sizing, soft fabrics, fun prints for schools & events.', from: '₹599/unit', badge: '' },
+  { icon: Wind, title: 'Outerwear', desc: 'Windbreakers, bomber jackets, varsity jackets with embroidery.', from: '₹2,699/unit', badge: 'Premium' },
+  { icon: Sparkles, title: 'Custom Patches', desc: 'Chenille, embroidered, PVC, and woven patches for any use.', from: '₹199/unit', badge: '' },
 ]
 
 export default function Catalog() {

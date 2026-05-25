@@ -71,7 +71,7 @@ export default function QuoteForm() {
               </div>
               <div>
                 <label htmlFor="email" className={labelClass}>Email Address</label>
-                <input id="email" name="email" type="email" required value={formData.email} onChange={handleChange} placeholder="john@company.com" className={inputClass} />
+                <input id="email" name="email" type="email" required value={formData.email} onChange={handleChange} placeholder="name@company.com" className={inputClass} />
               </div>
             </div>
 
@@ -82,7 +82,7 @@ export default function QuoteForm() {
               </div>
               <div>
                 <label htmlFor="phone" className={labelClass}>Phone Number</label>
-                <input id="phone" name="phone" type="tel" value={formData.phone} onChange={handleChange} placeholder="+1 (555) 000-0000" className={inputClass} />
+                <input id="phone" name="phone" type="tel" value={formData.phone} onChange={handleChange} placeholder="+91 90045 56455" className={inputClass} />
               </div>
             </div>
 
@@ -152,7 +152,7 @@ export default function QuoteForm() {
                 </div>
                 <div>
                   <div className="text-sm text-white/80">Email</div>
-                  <div className="text-xs text-white/30">orders@threadforge.com</div>
+                  <div className="text-xs text-white/30">buildhelix@gmail.com</div>
                 </div>
               </div>
             </div>

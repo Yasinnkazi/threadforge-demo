@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: 'Do you offer custom labeling and packaging?',
-    a: 'Absolutely. We provide woven neck labels, garment tags, poly bag branding, and custom packaging. Setup starts at $75 per label design. Ask your account manager for a complete packaging quote.',
+    a: 'Absolutely. We provide woven neck labels, garment tags, poly bag branding, and custom packaging. Setup starts at ₹6,000 per label design. Ask your account manager for a complete packaging quote.',
   },
   {
     q: 'What file formats do you accept for artwork?',
